@@ -1,0 +1,16 @@
+{
+ "folds": [
+  {
+   "fold": 1,
+   "recipe": "v2",
+   "epochs": 11,
+   "lr": 0.003,
+   "batch_size": 128,
+   "optimizer": "Adam",
+   "weight_decay": 0.01,
+   "dropout": 0.0,
+   "dim": 256,
+   "label_smoothing": 0.05
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "folds": [
+  {
+   "fold": 1,
+   "recipe": "v2",
+   "epochs": 34,
+   "lr": 0.001,
+   "batch_size": 128,
+   "optimizer": "AdamW",
+   "weight_decay": 0.001,
+   "dropout": 0.0,
+   "dim": 256,
+   "label_smoothing": 0.0
+  },
+  {
+   "fold": 2,
+   "recipe": "v2",
+   "epochs": 15,
+   "lr": 0.001,
+   "batch_size": 128,
+   "optimizer": "AdamW",
+   "weight_decay": 0.001,
+   "dropout": 0.0,
+   "dim": 256,
+   "label_smoothing": 0.0
+  },
+  {
+   "fold": 3,
+   "recipe": "v2",
+   "epochs": 24,
+   "lr": 0.001,
+   "batch_size": 128,
+   "optimizer": "AdamW",
+   "weight_decay": 0.001,
+   "dropout": 0.0,
+   "dim": 256,
+   "label_smoothing": 0.0
+  },
+  {
+   "fold": 4,
+   "recipe": "v2",
+   "epochs": 11,
+   "lr": 0.001,
+   "batch_size": 256,
+   "optimizer": "AdamW",
+   "weight_decay": 0.01,
+   "dropout": 0.1,
+   "dim": 1024,
+   "label_smoothing": 0.05
+  },
+  {
+   "fold": 5,
+   "recipe": "v2",
+   "epochs": 4,
+   "lr": 0.0001,
+   "batch_size": 128,
+   "optimizer": "AdamW",
+   "weight_decay": 0.001,
+   "dropout": 0.5,
+   "dim": 256,
+   "label_smoothing": 0.0
+  }
+ ]
+}
